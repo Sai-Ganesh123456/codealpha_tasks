@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Credit Score Prediction</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Credit Score Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="number" name="age"
+               placeholder="Age" required>
+
+        <input type="number" name="income"
+               placeholder="Annual Income" required>
+
+        <input type="number" name="salary"
+               placeholder="Monthly Salary" required>
+
+        <input type="number" name="bank_accounts"
+               placeholder="Bank Accounts" required>
+
+        <input type="number" name="credit_cards"
+               placeholder="Credit Cards" required>
+
+        <input type="number" name="interest_rate"
+               placeholder="Interest Rate" required>
+
+        <input type="number" name="loans"
+               placeholder="Number of Loans" required>
+
+        <button type="submit">
+            Predict
+        </button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</div>
+
+</body>
+</html>
